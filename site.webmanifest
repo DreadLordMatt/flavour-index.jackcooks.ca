@@ -1,0 +1,13 @@
+{
+  "name": "Flavor Companion",
+  "short_name": "Flavor",
+  "description": "An interactive companion to The Flavor Bible — explore ingredient pairings and affinities.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f0",
+  "theme_color": "#faf7f0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
